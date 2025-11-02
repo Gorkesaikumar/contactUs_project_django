@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django specific
+db.sqlite3
+*.log
+*.pot
+*.pyc
+local_settings.py
+
+# Environments
+.env
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Static and media
+/staticfiles/
+/media/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Coverage and testing
+.coverage
+.tox/
+.nox/
+.cache/
+.pytest_cache/
+coverage.xml
+.env
+
+# Migrations (optional — only if you don’t want to push them)
+# */migrations/
